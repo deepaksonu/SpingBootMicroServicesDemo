@@ -1,6 +1,10 @@
 server:
   port: 9191
 
+rate-limit:
+  max-requests: 100
+  window-millis: 300000
+
 spring:
   application:
     name: API-GATEWAY
